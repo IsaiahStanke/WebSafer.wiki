@@ -1,3 +1,17 @@
-Welcome to the WebSafer wiki! WebSafer is a tool written in Python 3.9 to block websites using Window's host's system file. Below is installation instructions and dependences that it requires! If you have any problems, please don't be afraid to post it within the "Issues" channel. 
+Welcome to the WebSafer wiki! WebSafer is a tool written in Python 3.9 to block websites using Window's host's system file. Below are the installation instructions and dependencies that it requires! If you have any problems, please don't be afraid to post them within the "Issues" channel. I'm very new to this and I am more than sure I have missed a lot of things, if you have any suggestions then do not hesitate to tell me them! 
 
-1. `git clone `
+
+### **Installation**
+1. `git clone https://github.com/IsaiahStanke/WebSafer.git`
+2. `cd WebSafer`
+3. `pip install e .`
+
+### Dependencies
+1. colorama
+2. shutil 
+3. OS
+4. time
+5. icmplib
+6. lib2to3.pytree
+
+
