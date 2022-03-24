@@ -4,7 +4,8 @@ Welcome to the WebSafer wiki! WebSafer is a tool written in Python 3.9 to block 
 ### **Installation**
 1. `git clone https://github.com/IsaiahStanke/WebSafer.git`
 2. `cd WebSafer`
-3. `pip install e .`
+3. `python setup.py install`
+4. `python main.py`
 
 ### Dependencies
 1. colorama
