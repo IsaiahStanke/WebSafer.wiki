@@ -14,6 +14,5 @@ Welcome to the WebSafer wiki! WebSafer is a tool written in Python 3.9 to block 
 4. time
 5. icmplib
 6. lib2to3.pytree
-7. ctypes
 
 
